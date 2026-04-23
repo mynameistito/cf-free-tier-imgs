@@ -1,0 +1,39 @@
+README.md
+  bcbd67979f7518ae 9,15-18
+  687513c7cbabf836 1-8,10-14,19-56
+package.json
+  687513c7cbabf836 12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.3.2",
+  "base_commit_sha": "bd1023672d26ec8e4e75c2e085ece4a0c6c8ffa4",
+  "prompts": {
+    "687513c7cbabf836": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_247a9cc40ffeBUd9FW6QiwdUgp",
+        "model": "unknown"
+      },
+      "human_author": "Tito",
+      "messages": [],
+      "total_additions": 53,
+      "total_deletions": 12,
+      "accepted_lines": 52,
+      "overriden_lines": 0
+    },
+    "bcbd67979f7518ae": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_247a26bfaffePlm37ryldwidqU",
+        "model": "unknown"
+      },
+      "human_author": "Tito",
+      "messages": [],
+      "total_additions": 5,
+      "total_deletions": 1,
+      "accepted_lines": 5,
+      "overriden_lines": 0
+    }
+  }
+}
