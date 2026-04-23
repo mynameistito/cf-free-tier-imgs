@@ -1,0 +1,17 @@
+{
+  "name": "cf-free-tier-imgs",
+  "version": "0.0.0",
+  "devDependencies": {
+    "puppeteer": "^24.42.0",
+    "typescript": "~6.0.2",
+    "vite": "^8.0.9"
+  },
+  "private": true,
+  "scripts": {
+    "dev": "portless cf-meme vite",
+    "build": "tsc && vite build && bun run screenshots.ts",
+    "preview": "vite preview",
+    "screenshots": "bun run build && bun run screenshots.ts"
+  },
+  "type": "module"
+}
